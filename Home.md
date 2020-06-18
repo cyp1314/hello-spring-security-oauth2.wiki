@@ -74,4 +74,4 @@
 
 接口待开发中。直接访问 `http://127.0.0.1:8083/auth/user` 获取到用户数据。
 
-![image-20200618183722949](C:\Users\xjche\AppData\Roaming\Typora\typora-user-images\image-20200618183722949.png)
+![image-20200618183722949](https://user-images.githubusercontent.com/33513409/85010746-193da280-b193-11ea-982c-9e8d4b7ebce9.png)
